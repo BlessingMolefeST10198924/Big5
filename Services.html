@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services - Big 5 Community Development</title>
+</head>
+<body style="margin:0; font-family: Arial, sans-serif; background:#FF6347; color:#333;">
+<div style="background:#2c7a7b; color:white; padding:20px; text-align:center;">
+    <h1 style="margin:0;">Big 5 Community Development</h1>
+
+    <nav style="margin:25px 50px 25px 50px; background-color:coral">
+        <a href="#">Home</a>
+
+        <a href="#">Services</a>
+
+        <a href="#" class="active">About</a>
+
+        <a href="#">Contact</a>
+    </nav>
+
+
+
+</div>
+
+<!-- HERO SECTION -->
+<div style="padding:60px; background:#d9eef0; text-align:center;">
+    <h2 style="font-size:40px;">Home-Based Care Services</h2>
+    <br/>
+    <p style="font-size:20px;">"Caring for the Elderly with Respect, Empathy & Kindness"</p>
+    <hr/>
+</div>
+
+<!-- SERVICES SECTION -->
+<div style="padding:40px; max-width:1000px; margin:auto;">
+
+    <h2 style="text-align:center; font-size:32px;">Our Services</h2>
+
+    <!-- SERVICE CARDS -->
+    <div style="display:flex; flex-wrap:wrap; gap:20px; justify-content:center; margin-top:30px;">
+
+        <!-- Card 1 -->
+        <div onclick="toggleDetails('s1')"
+             style="width:280px; background:white; padding:20px; border-radius:12px; cursor:pointer; box-shadow:0 4px 10px rgba(0,0,0,0.1);">
+            <h3>👩‍⚕️ Home Care</h3>
+            <p>60 beneficiaries. Caregivers home visits. Monitor wellbeing and health needs. Assist with household tasks where necessary. Provide personal care support.</p>
+            <div id="s1" style="display:none; margin-top:10px; color:#555;">
+                Assistance with daily living activities to ensure dignity and comfort.
+            </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div onclick="toggleDetails('s2')"
+             style="width:280px; background:white; padding:20px; border-radius:12px; cursor:pointer; box-shadow:0 4px 10px rgba(0,0,0,0.1);">
+            <h3>💊 Day Care Centre</h3>
+            <p> 100 beneficiaries. Assist with daily activities including exercises. Cook and serve nutritious meals( Breakfast and lunch). Offer emotional and social support. Health awareness support and Monthly elderly gatherings.</p>
+            <div id="s2" style="display:none; margin-top:10px; color:#555;">
+                Ensuring Home assistance, support, companionship and emotional-wellbeing.
+            </div>
+        </div>
+
+
+
+    </div>
+</div>
+
+<!-- WHY CHOOSE US -->
+<div style="background:#ffffff; padding:40px; text-align:center;">
+    <h2>Why Choose Us?</h2>
+    <p style="font-size:18px; max-width:700px; margin:auto;">
+        We provide compassionate, professional care in the comfort of your home.
+        Our trained caregivers ensure safety, dignity, and peace of mind.
+    </p>
+</div>
+
+<!-- CALL TO ACTION -->
+<div style="background:#e6f2f2; padding:40px; text-align:center;">
+    <h2>Need Our Services?</h2>
+    <button onclick="contactAlert()"
+            style="padding:15px 25px; font-size:18px; background:#2c7a7b; color:white; border:none; border-radius:6px; cursor:pointer;">
+        Contact Us: Patricia Molekwa:
+        082 267 0495
+    </button>
+</div>
+
+<!-- FOOTER -->
+<div style="background:#2c7a7b; color:white; text-align:center; padding:15px;">
+    <p>&copy; 2020 Big 5 Community Development | All Rights Reserved</p>
+</div>
+
+<!-- JAVASCRIPT -->
+<script>
+    function toggleDetails(id) {
+        let element = document.getElementById(id);
+        if (element.style.display === "none") {
+            element.style.display = "block";
+        } else {
+            element.style.display = "none";
+        }
+    }
+
+    function contactAlert() {
+        alert("Call us at +27 123 456 789 or visit our office to learn more!");
+    }
+</script>
+
+
+</body>
+</html>
